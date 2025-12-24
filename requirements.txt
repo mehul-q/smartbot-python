@@ -1,0 +1,17 @@
+wikipedia
+pyttsx3
+gTTS
+playsound==1.2.2
+
+# Note: tkinter comes pre-installed with Python on most systems. Linux users may need to install it separately.
+
+# already present in python just need to import these :
+# tkinter
+# threading
+# math
+# os
+# re
+# subprocess
+# collections
+# tempfile
+

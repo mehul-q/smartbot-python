@@ -1,0 +1,430 @@
+You: shoow history
+You: who is sharukh khan
+You: who is pawan singh
+You: give the various characterstics of ccloud computing
+You: give the various characteristics of cloud computing
+You: newwtons third law
+You: 
+You: who is tim cook
+You: WHO IS VARUN DHAWAN
+You: WHO IS VARUN DHAWAN
+You: WHO IS VARUN DHAWAN?
+You: WHO IS VARUN DHAWAN
+You: who is varun dhawan
+You: write a code for adding of two numbers
+You: who is varun dhawan
+Bot (Info): Varun Dhawan (Hindi pronunciation: [ʋəɾʊɳ d̪ʱəʋən]; born 24 April 1987) is an Indian actor who works in Hindi films. One of India's highest-paid actors, he has been featured in Forbes India's Celebrity 100 list in the 2010s.
+You: write a code in  c to add two numbers
+Bot (Code): [Simulated Code Generator]: Write a C program to write a code in  c to add two numbers.
+You: WHO IS AMIT KUMAR
+Bot (Info): Amit Kumar (born 3 July 1952) is an Indian playback singer, music composer and actor. Kumar launched his own music production company, named Kumar Brothers Music.
+You: Whois Nvidia CEO
+Bot (Info): Sorry, I couldn't find anything for that.
+You: Who is the NVidia CEO ?
+You: write a program in c to add two numbers
+Bot (Code):
+#include <stdio.h>
+
+int main() {
+    // C program to In c to add two numbers
+    
+    printf("This is a sample C program to In c to add two numbers.\n");
+    
+    return 0;
+}
+You: write a program to add two numbers
+Bot (Code):
+#include <stdio.h>
+
+int main() {
+    // C program to Add two numbers
+    
+    printf("This is a sample C program to Add two numbers.\n");
+    
+    return 0;
+}
+You: sum of [1,2,3,
+Bot (Math): The sum of the array is 6
+You: what is artificial intelligence
+Bot (Info): Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.
+You: who is nvidia ceo
+You: who is sharukh
+You: who is nvidia ceo
+You: who is sharukh khan?
+Bot (Info): An error occurred while searching Wikipedia: HTTPConnectionPool(host='en.wikipedia.org', port=80): Max retries exceeded with url: /w/api.php?list=search&srprop=&srlimit=1&limit=1&srsearch=who+is+sharukh+khan%3F&srinfo=suggestion&format=json&action=query (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001EDD25B4980>, 'Connection to en.wikipedia.org timed out. (connect timeout=None)'))
+You: make a code to add two numbers
+Bot (Code):
+#include <stdio.h>
+
+int main() {
+    // C program to Make a code to add two numbers
+    
+    printf("This is a sample C program to Make a code to add two numbers.\n");
+    
+    return 0;
+}
+You: who is nvidia ceo
+You: WHO IS SHARUKH KHAN
+Bot (Info): Shah Rukh Khan (pronounced [ˈʃaːɦɾʊx xäːn] ; born 2 November 1965), popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema. Referred to in the media as the "Baadshah of Bollywood" and "King Khan", he has appeared in more than 100 films and earned numerous accolades, including a National Film Award and 15 Filmfare Awards.
+You: make a code for add two numbers
+Bot (Code):
+#include <stdio.h>
+
+int main() {
+    // C program to a code for add two numbers
+    printf("This is a sample program to a code for add two numbers.\n");
+    return 0;
+}
+You: implement code in c to add 2 numbers
+Bot (Math): The sum of the array is 2.0
+You: write a code in c add 2 numbers
+Bot (Math): The sum of the array is 2.0
+You: Write a C program for bubble sort
+Bot (Math): Sorted array: []
+You: write a code to add 2 numbers
+Bot (Code):
+```
+function add(a, b) {
+    return a + b;
+}
+```
+You: write a code in c to do insertion sort
+Bot (Code):
+// Insertion Sort Implementation in C
+#include <stdio.h>
+
+void insertionSort(int arr[], int n) {
+    int i, key, j;
+    for (i = 1; i < n; i++) {
+        key = arr[i];
+        j = i - 1;
+        
+        // Move elements of arr[0..i-1], that are greater than key, to one position ahead
+        while (j >= 0 && arr[j] > key) {
+            arr[j + 1] = arr[j];
+            j = j - 1;
+        }
+        
+        // Put key at its correct position
+        arr[j + 1] = key;
+    }
+}
+
+int main() {
+    int arr[] = {8, 5, 2, 9, 1, 3, 4};
+    int n = sizeof(arr) / sizeof(arr[0]);
+    
+    insertionSort(arr, n);
+    
+    // Print the sorted array
+    for (int i = 0; i < n; i++) {
+        printf("%d ", arr[i]);
+    }
+    
+    return 0;
+}
+
+This is an implementation of Insertion Sort in C. The function takes two arguments, an array and its size. It sorts the elements of the array in ascending order using the insertion sort algorithm. The function uses a for loop to iterate over the array from index 1 to n-1, where n is the size of the array. For each iteration, it finds the correct position for the current element in the sorted array by comparing it with the previous elements. It then moves all the greater elements one position ahead and puts the current element at its correct position. The function prints the sorted array after sorting.
+
+Note: This is a basic implementation of insertion sort. A more efficient version would use a temporary variable to store the key element instead of iterating over the entire array for each iteration.
+You: albert ienstien
+Bot (Info): Sorry, no Wikipedia page was found for that query.
+You: who is shah rukh khan
+Bot (Info): Shah Rukh Khan (pronounced [ˈʃaːɦɾʊx xäːn] ; born as Shahrukh Khan on 2 November 1965), popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema. Referred to in the media as the "Baadshah of Bollywood" and "King Khan", he has appeared in more than 100 films and earned numerous accolades, including a National Film Award and 15 Filmfare Awards.
+You: what is machine learning
+Bot (Info): Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalise to unseen data, and thus perform tasks without explicit instructions. Within a subdiscipline in machine learning, advances in the field of deep learning have allowed neural networks, a class of statistical algorithms, to surpass many previous machine learning approaches in performance.
+You: artificial intelligence
+Bot (Info): Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.
+You: 5+2
+Bot (Math): The result is 7
+You: who is virat kohli
+Bot (Info): Virat Kohli (Hindi pronunciation: [ʋɪˈɾaːʈᵊ ˈkoːɦᵊliː] , born 5 November 1988) is an Indian international cricketer and the former captain of the Indian national cricket team. He is a right-handed batsman and an occasional medium-pace bowler.
+You: square root of 25
+Bot (Math): The square root of 25.0 is 5.0
+You: write a c program to add two numbers
+Bot (Code):
+```
+#include <stdio.h>
+
+int main() {
+    int num1, num2, sum;
+
+    printf("Enter the first number: ");
+    scanf("%d", &num1);
+
+    printf("Enter the second number: ");
+    scanf("%d", &num2);
+
+    sum = num1 + num2;
+
+    printf("The sum is: %d\n", sum);
+
+    return 0;
+}
+```
+This program will prompt the user to enter two integers, and then it will add them together and print the result.
+You: who is newton
+Bot (Info): Sir Isaac Newton (4 January [O.S. 25 December] 1643 – 31 March [O.S. 20 March] 1727) was an English polymath active as a mathematician, physicist, astronomer, alchemist, theologian, author, and inventor. He was a key figure in the Scientific Revolution and the Enlightenment that followed.
+You: write a c program to add two numbers
+Bot (Code):
+int main() {
+  int num1, num2, sum;
+
+  printf("Enter the first number: ");
+  scanf("%d", &num1);
+
+  printf("Enter the second number: ");
+  scanf("%d", &num2);
+
+  sum = num1 + num2;
+
+  printf("The sum of %d and %d is %d.", num1, num2, sum);
+
+  return 0;
+}
+You: 5+2
+Bot (Math): The result is 7
+You: who is varun dhawan
+Bot (Info): Varun Dhawan (Hindi pronunciation: [ʋəɾʊɳ d̪ʱəʋən]; born 24 April 1987) is an Indian actor who works in Hindi films. One of India's highest-paid actors, he has been featured in Forbes India's Celebrity 100 list in the 2010s.
+You: 5+2
+Bot (Math): The result is 7
+You: 5+0
+Bot (Math): The result is 5
+You: 5+2
+Bot (Math): The result is 7
+You: write a code to add 2 numbers
+Bot (Code):
+```
+function add(a, b) {
+  return a + b;
+}
+```
+This is a basic example of how you can write a function in JavaScript to add two numbers. The function takes two arguments `a` and `b`, which are the numbers you want to add, and it returns their sum. You can call this function by passing in the two numbers you want to add, like this:
+```
+console.log(add(3, 5)); // Output: 8
+```
+This will log the result of adding `3` and `5`, which is `8`.
+You: 5+2
+Bot (Math): The result is 7
+You: who is Elon Musk
+Bot (Info): Elon Reeve Musk (born June 28, 1971) is a businessman and entrepreneur known for his leadership of Tesla, SpaceX, Twitter, and xAI. Musk has been the wealthiest person in the world since 2021; as of October 2025, Forbes estimates his net worth to be around $500 billion.
+Born into a wealthy family in Pretoria, South Africa, Musk emigrated in 1989 to Canada; he had obtained Canadian citizenship at birth through his Canadian-born mother.
+You: 5+2
+Bot (Math): The result is 7
+You: write a code in c to do bubble sort
+Bot (Code):
+```
+#include <stdio.h>
+
+void bubbleSort(int arr[], int n) {
+    int i, j, temp;
+    for (i = 0; i < n - 1; i++) {
+        for (j = 0; j < n - i - 1; j++) {
+            if (arr[j] > arr[j + 1]) {
+                // swap elements
+                temp = arr[j];
+                arr[j] = arr[j + 1];
+                arr[j + 1] = temp;
+            }
+        }
+    }
+}
+
+int main() {
+    int n, i, arr[n];
+
+    printf("Enter the number of elements: ");
+    scanf("%d", &n);
+
+    printf("Enter the elements: ");
+    for (i = 0; i < n; i++) {
+        scanf("%d", &arr[i]);
+    }
+
+    bubbleSort(arr, n);
+
+    printf("The sorted array is: ");
+    for (i = 0; i < n; i++) {
+        printf("%d ", arr[i]);
+    }
+    return 0;
+}
+```
+This code uses the bubble sort algorithm to sort an array of integers in ascending order. The `bubbleSort` function takes an array and its size as input, and sorts the array in place using a simple bubble sort algorithm. The main function first prompts the user for the number of elements in the array, then reads each element from the user and stores it in the array. Finally, it calls the `bubbleSort` function to sort the array, and prints the sorted array to the console.
+
+Note that this code uses a simple bubble sort algorithm that is not efficient for large arrays. A more efficient sorting algorithm such as quicksort or mergesort would be better suited for larger datasets.
+You: 5+2
+Bot (Math): The result is 7
+You: who is narendra modi
+Bot (Info): Narendra Damodardas Modi (born 17 September 1950) is an Indian politician who has served as the  prime minister of India since 2014. Modi was the chief minister of Gujarat from 2001 to 2014 and is the member of parliament (MP) for Varanasi.
+You: write a code in c to add 2 number
+Bot (Code):
+```
+#include <stdio.h>
+
+int main() {
+    int num1, num2;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &num1, &num2);
+    int sum = num1 + num2;
+    printf("Sum of the two numbers is %d\n", sum);
+    return 0;
+}
+```
+This code will prompt the user to enter two integers, and then it will calculate their sum using the `+` operator. The result will be printed to the console.
+You: 15+8*2
+Bot (Math): The result is 31
+You: sort[1,5,3,4,6]
+Bot (Math): Sorted array: [1.0, 3.0, 4.0, 5.0, 6.0]
+You: sum of 2+2
+Bot (Math): The sum of the array is 4.0
+You: 12/2
+Bot (Math): The result is 6.0
+You: write a code in c to do bubble sort
+Bot (Code):
+```
+#include <stdio.h>
+
+void bubbleSort(int arr[], int n) {
+    for (int i = 0; i < n - 1; i++) {
+        for (int j = 0; j < n - i - 1; j++) {
+            if (arr[j] > arr[j + 1]) {
+                int temp = arr[j];
+                arr[j] = arr[j + 1];
+                arr[j + 1] = temp;
+            }
+        }
+    }
+}
+
+int main() {
+    int arr[] = {4, 2, 7, 3, 8, 6, 5};
+    int n = sizeof(arr) / sizeof(arr[0]);
+    bubbleSort(arr, n);
+    for (int i = 0; i < n; i++) {
+        printf("%d ", arr[i]);
+    }
+    return 0;
+}
+```
+This is a basic implementation of the bubble sort algorithm in C. It takes an array of integers as input and sorts it using the bubble sort algorithm. The `bubbleSort` function first loops through the entire array, comparing adjacent elements and swapping them if they are in the wrong order. The `main` function creates an example array and calls the `bubbleSort` function to sort it. Finally, it prints out the sorted array using a for loop.
+You: google
+Bot (Info): Sorry, no Wikipedia page was found for that query.
+You: what is google
+Bot (Info): Google LLC ( , GOO-gəl) is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer electronics, and artificial intelligence (AI). It has been referred to as "the most powerful company in the world" by the BBC, and is one of the world's most valuable brands.
+You: who is nvidia founder
+Bot (Info): This list contains general information about graphics processing units (GPUs) and video cards from Nvidia, based on official specifications. In addition some Nvidia motherboards come with integrated onboard GPUs.
+You: 5+2
+Bot (Math): The result is 7
+You: 5+2
+Bot (Math): The result is 7
+You: What is Time Complexity
+Bot (Info): In theoretical computer science, the time complexity is the computational complexity that describes the amount of computer time it takes to run an algorithm. Time complexity is commonly estimated by counting the number of elementary operations performed by the algorithm, supposing that each elementary operation takes a fixed amount of time to perform.
+You: Write a Program in c to implement linked list
+You: Write a program in c to implement linked list
+Bot (Code):
+Here is an example of how you could implement a linked list in C:
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+// Struct for the node of the linked list
+typedef struct Node {
+    int data;
+    struct Node* next;
+} Node;
+
+int main() {
+    // Create a new node
+    Node* head = malloc(sizeof(Node));
+    head->data = 10;
+    head->next = NULL;
+
+    // Append a new node to the end of the list
+    Node* current = head;
+    while (current->next != NULL) {
+        current = current->next;
+    }
+    current->next = malloc(sizeof(Node));
+    current->next->data = 20;
+    current->next->next = NULL;
+
+    // Print the elements of the list
+    current = head;
+    while (current != NULL) {
+        printf("%d ", current->data);
+        current = current->next;
+    }
+
+    return 0;
+}
+```
+This program creates a linked list with two nodes, one containing the value 10 and the other containing the value 20. The list is created by allocating memory for each node using `malloc`, and then setting the `data` field of each node to the appropriate value. The `next` field of each node is used to link together the nodes in the list, with the final node having a `next` field set to `NULL`.
+
+The program then uses a loop to print out the elements of the list, starting with the head node and iterating through each node until it reaches the end of the list. Each time the loop runs, it prints out the value stored in the `data` field of the current node using `printf`.
+
+Note that this is just one example of how you could implement a linked list in C, and there are many other ways to do it. The specific implementation will depend on your specific needs and requirements.
+You: 5+2
+Bot (Math): The result is 7
+You: 5+2
+Bot (Math): The result is 7
+You: who is narendra modi
+Bot (Info): Narendra Damodardas Modi (born 17 September 1950) is an Indian politician who has served as the  prime minister of India since 2014. Modi was the chief minister of Gujarat from 2001 to 2014 and is the member of parliament (MP) for Varanasi.
+You: write a code in c to implement a code in linked list
+Bot (Code):
+Here is an example of how you could implement a linked list in C:
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+// Structure to represent a node in the linked list
+struct Node {
+    int data;
+    struct Node* next;
+};
+
+// Function to create a new node with a given data value
+struct Node* createNode(int data) {
+    struct Node* newNode = malloc(sizeof(struct Node));
+    newNode->data = data;
+    newNode->next = NULL;
+    return newNode;
+}
+
+// Function to insert a node at the beginning of the linked list
+void insertAtBeginning(struct Node** head, int data) {
+    struct Node* newNode = createNode(data);
+    newNode->next = *head;
+    *head = newNode;
+}
+
+// Function to print the contents of a linked list
+void printLinkedList(struct Node* head) {
+    while (head != NULL) {
+        printf("%d ", head->data);
+        head = head->next;
+    }
+    printf("\n");
+}
+
+int main() {
+    struct Node* head = NULL;
+    
+    // Insert 5 nodes at the beginning of the linked list
+    for (int i = 0; i < 5; i++) {
+        insertAtBeginning(&head, i);
+    }
+    
+    // Print the contents of the linked list
+    printLinkedList(head);
+    
+    return 0;
+}
+```
+This code creates a struct `Node` that has two fields: `data`, which is an integer representing the value stored in the node, and `next`, which is a pointer to the next node in the linked list. The function `createNode` takes an integer value as input and returns a new node with that value. The function `insertAtBeginning` takes a pointer to the head of the linked list and an integer value as input, creates a new node with that value, and inserts it at the beginning of the linked list by updating the `next` field of the previous head node. Finally, the function `printLinkedList` takes a pointer to the head of the linked list as input and prints the contents of the list by following the links until it reaches the end of the list.
+
+You can use this code as a starting point for your own implementation of a linked list in C.
+You: hii
+Bot (Info): Did you mean: Hello Internet, Hi (magazine), "Hi" (Ofra Haza song), Hi and Lois, Hi Records
+You: hello
+Bot (Info): In religion and folklore, hell is a location or state in the afterlife in which souls are subjected to punishment after death. Religions with a linear divine history sometimes depict hells as eternal, such as in some versions of Christianity and Islam, whereas religions with reincarnation usually depict a hell as an intermediary period between incarnations, as is the case in the Indian religions.
